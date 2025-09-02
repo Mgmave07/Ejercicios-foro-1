@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "VolumenTotal/1.0.0": {
+        "runtime": {
+          "VolumenTotal.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VolumenTotal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

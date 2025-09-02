@@ -1,0 +1,14 @@
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.AssemblyInfoInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.AssemblyInfo.cs
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.csproj.CoreCompileInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\bin\Debug\net8.0\Leche.exe
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\bin\Debug\net8.0\Leche.deps.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\bin\Debug\net8.0\Leche.runtimeconfig.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\bin\Debug\net8.0\Leche.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\bin\Debug\net8.0\Leche.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\refint\Leche.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\Leche.genruntimeconfig.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\Leche\obj\Debug\net8.0\ref\Leche.dll

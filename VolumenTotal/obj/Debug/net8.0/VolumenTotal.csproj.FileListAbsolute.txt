@@ -1,0 +1,14 @@
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\bin\Debug\net8.0\VolumenTotal.exe
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\bin\Debug\net8.0\VolumenTotal.deps.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\bin\Debug\net8.0\VolumenTotal.runtimeconfig.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\bin\Debug\net8.0\VolumenTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\bin\Debug\net8.0\VolumenTotal.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.AssemblyInfoInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.AssemblyInfo.cs
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.csproj.CoreCompileInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\refint\VolumenTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\VolumenTotal.genruntimeconfig.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\VolumenTotal\obj\Debug\net8.0\ref\VolumenTotal.dll

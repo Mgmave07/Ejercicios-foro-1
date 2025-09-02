@@ -1,0 +1,14 @@
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\bin\Debug\net8.0\AreaTotal.exe
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\bin\Debug\net8.0\AreaTotal.deps.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\bin\Debug\net8.0\AreaTotal.runtimeconfig.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\bin\Debug\net8.0\AreaTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\bin\Debug\net8.0\AreaTotal.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.AssemblyInfoInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.AssemblyInfo.cs
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.csproj.CoreCompileInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\refint\AreaTotal.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\AreaTotal.genruntimeconfig.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\AreaTotal\obj\Debug\net8.0\ref\AreaTotal.dll

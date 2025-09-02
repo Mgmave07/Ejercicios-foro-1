@@ -1,0 +1,14 @@
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\bin\Debug\net8.0\HorasViaje.exe
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\bin\Debug\net8.0\HorasViaje.deps.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\bin\Debug\net8.0\HorasViaje.runtimeconfig.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\bin\Debug\net8.0\HorasViaje.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\bin\Debug\net8.0\HorasViaje.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.AssemblyInfoInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.AssemblyInfo.cs
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.csproj.CoreCompileInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\refint\HorasViaje.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\HorasViaje.genruntimeconfig.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\HorasViaje\obj\Debug\net8.0\ref\HorasViaje.dll

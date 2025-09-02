@@ -1,0 +1,14 @@
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\bin\Debug\net8.0\DistanciaRecorrida.exe
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\bin\Debug\net8.0\DistanciaRecorrida.deps.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\bin\Debug\net8.0\DistanciaRecorrida.runtimeconfig.json
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\bin\Debug\net8.0\DistanciaRecorrida.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\bin\Debug\net8.0\DistanciaRecorrida.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.AssemblyInfoInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.AssemblyInfo.cs
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.csproj.CoreCompileInputs.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\refint\DistanciaRecorrida.dll
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.pdb
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\DistanciaRecorrida.genruntimeconfig.cache
+C:\Users\mgmav\OneDrive\Escritorio\Ejericios foro 1\DistanciaRecorrida\obj\Debug\net8.0\ref\DistanciaRecorrida.dll
